@@ -1,5 +1,4 @@
 ## Instructions for setting up a Near Detector software area based on a recent nightly build
-24-Jul-2023 - Work in progress (testing ongoing)
 
 <!--
 &#x1F53A;Please Note&#x1F53A; that these instructions have been updated to use Data Readout Map files instead of Hardware Map files, as of 24-May-2023.  If you are starting fresh, then you won't need to worry about the difference.  If you are familiar with using Hardware Map files and want to convert existing ones to Data Readout Map files, you can do that using the following steps:
